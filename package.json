@@ -1,0 +1,13 @@
+{
+  "name": "angels-burger",
+  "version": "1.0.0",
+  "description": "Angel's Burger — ordering site with a Node.js + SQLite backend (no npm dependencies)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=22.5.0" },
+  "license": "UNLICENSED",
+  "private": true
+}

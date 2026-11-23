@@ -1,0 +1,590 @@
+{
+  "menu": [
+    {
+      "id": "classic-burger",
+      "category": "burgers",
+      "name": "Classic Angel's Burger",
+      "badge": "BUY 1 TAKE 1",
+      "tag": "BESTSELLER",
+      "subtitle": "PAIR PRICE",
+      "price": 40,
+      "emoji": "🍔🍔",
+      "desc": "Two savory beef patties freshly grilled on the flat-top with signature sweet-savory dressing."
+    },
+    {
+      "id": "double-cheesy",
+      "category": "burgers",
+      "name": "Double Cheesy Burger",
+      "badge": "TWIN PATTY",
+      "tag": "CHEESY",
+      "subtitle": "DOUBLE SIZZLE",
+      "price": 50,
+      "emoji": "🧀🍔",
+      "desc": "Double beef patties layered with twin cheddar slices and Angel's secret house burger spread."
+    },
+    {
+      "id": "classic-hungarian",
+      "category": "hotdogs",
+      "name": "Classic Hungarian",
+      "badge": "JUMBO FRANK",
+      "tag": "CLASSIC",
+      "subtitle": "PAIR PRICE",
+      "price": 70,
+      "emoji": "🌭",
+      "desc": "Juicy grilled red frankfurter in soft warm bun with sweet pickle relish and mustard dressing."
+    },
+    {
+      "id": "cheesy-supreme-dog",
+      "category": "hotdogs",
+      "name": "Cheesy Supreme Dog",
+      "badge": "BUY 1 TAKE 1",
+      "tag": "HOT DEAL",
+      "subtitle": "SOLO / PAIR",
+      "price": 50,
+      "emoji": "🌭🧀",
+      "desc": "Premium smoked jumbo sausage blanketed generously under warm melted cheddar cheese."
+    },
+    {
+      "id": "ultimate-feast",
+      "category": "specials",
+      "name": "Ultimate Angel's Feast",
+      "badge": "FULLY LOADED",
+      "tag": "KING SIZE",
+      "subtitle": "FULL MEAL",
+      "price": 75,
+      "emoji": "🍳🍔",
+      "desc": "Double patty burger with golden fried egg, thick savory ham slice, and double cheese blanket."
+    },
+    {
+      "id": "ham-egg-cheese",
+      "category": "specials",
+      "name": "Ham, Egg & Cheese Burger",
+      "badge": "MORNING & NIGHT",
+      "tag": "SPECIALTY",
+      "subtitle": "SPECIALTY",
+      "price": 60,
+      "emoji": "🥓🍳",
+      "desc": "Sunny-side-up egg paired with tender savory spiced ham and creamy melted American cheese."
+    }
+  ],
+  "addons": [
+    {
+      "id": "addon-cheese",
+      "name": "Melted Cheese",
+      "desc": "Warm savory blanket",
+      "price": 15,
+      "emoji": "🧀"
+    },
+    {
+      "id": "addon-egg",
+      "name": "Fried Sunny Egg",
+      "desc": "Crispy edge, runny yolk",
+      "price": 15,
+      "emoji": "🍳"
+    },
+    {
+      "id": "addon-bacon",
+      "name": "Crispy Bacon",
+      "desc": "2x sizzled strips",
+      "price": 12,
+      "emoji": "🥓"
+    },
+    {
+      "id": "addon-patty",
+      "name": "Extra Burger",
+      "desc": "Crisp & creamy patty",
+      "price": 10,
+      "emoji": "🥩"
+    }
+  ],
+  "branches": [
+    {
+      "id": "mnl-avenida",
+      "name": "ANGEL'S BURGER - AVENIDA",
+      "city": "Manila City",
+      "rating": 5,
+      "reviews": 8,
+      "distance": "0.4 km",
+      "address": "Zone 031, Rabbit Bus Terminal, Rizal Ave, Santa Cruz, Manila",
+      "phone": "(02) 8733-1102",
+      "tags": [
+        "Dine-in",
+        "Takeout",
+        "Open 24 Hours"
+      ],
+      "badge": "24 HRS",
+      "quote": "Mainit lagi kahit madaling araw bago sumakay ng bus!",
+      "open24": true,
+      "delivery": true,
+      "x": 46,
+      "y": 48
+    },
+    {
+      "id": "mnl-maceda",
+      "name": "ANGEL'S BURGER - MACEDA SAMPALOC",
+      "city": "Manila City",
+      "rating": 3.9,
+      "reviews": 81,
+      "distance": "1.1 km",
+      "address": "1106-A Maceda St, Brgy. 419, Zone 043, Sampaloc, Manila",
+      "phone": "(02) 8741-9023",
+      "tags": [
+        "Dine-in",
+        "Takeout",
+        "Late Night Hotspot"
+      ],
+      "badge": "P1-500",
+      "quote": "Go-to midnight merienda ng mga reviewees sa Sampaloc.",
+      "open24": true,
+      "delivery": true,
+      "x": 52,
+      "y": 44
+    },
+    {
+      "id": "mnl-isagani",
+      "name": "ANGEL'S BURGER - STA. CRUZ",
+      "city": "Manila City",
+      "rating": 4.2,
+      "reviews": 14,
+      "distance": "1.3 km",
+      "address": "Isagani St. cor. Blumentritt, Santa Cruz, Manila",
+      "phone": "(02) 8711-4421",
+      "tags": [
+        "Dine-in",
+        "Takeout"
+      ],
+      "badge": "FAST GRILL",
+      "quote": "Mabilis mag-serve at laging bagong toast ang tinapay.",
+      "open24": true,
+      "delivery": false,
+      "x": 44,
+      "y": 38
+    },
+    {
+      "id": "mnl-paco",
+      "name": "ANGEL'S BURGER - ANGEL LINAO PACO",
+      "city": "Manila City",
+      "rating": 4,
+      "reviews": 49,
+      "distance": "2.6 km",
+      "address": "2120 Angel Linao St., Paco, Manila",
+      "phone": "(02) 8563-8812",
+      "tags": [
+        "Takeout",
+        "Dine-in"
+      ],
+      "badge": "P1-500",
+      "quote": "Delicious burgers at an unbeatable price.",
+      "open24": false,
+      "delivery": true,
+      "x": 48,
+      "y": 60
+    },
+    {
+      "id": "mnl-pedrogil",
+      "name": "ANGEL'S BURGER - PEDRO GIL STA. ANA",
+      "city": "Manila City",
+      "rating": 4.1,
+      "reviews": 17,
+      "distance": "2.8 km",
+      "address": "2346 Pedro Gil St., Santa Ana, Manila",
+      "phone": "(02) 8564-2290",
+      "tags": [
+        "Takeout"
+      ],
+      "badge": "OPEN NOW",
+      "quote": "Ok for quick burger habang naghihintay ng jeep.",
+      "open24": false,
+      "delivery": true,
+      "x": 56,
+      "y": 62
+    },
+    {
+      "id": "mnl-pureza",
+      "name": "ANGEL'S BURGER - PUREZA STA. MESA",
+      "city": "Manila City",
+      "rating": 4.4,
+      "reviews": 22,
+      "distance": "2.4 km",
+      "address": "373 Pureza St., Sta. Mesa, Zone 064, San Miguel, Manila",
+      "phone": "(02) 8715-6634",
+      "tags": [
+        "Dine-in",
+        "Takeout"
+      ],
+      "badge": "NEW",
+      "quote": "Student favorite malapit sa PUP!",
+      "open24": true,
+      "delivery": true,
+      "x": 58,
+      "y": 50
+    },
+    {
+      "id": "qc-quezonst",
+      "name": "ANGEL'S BURGER NG BAYAN - 79 QUEZON ST",
+      "city": "Quezon City",
+      "rating": 4.8,
+      "reviews": 83,
+      "distance": "1.2 km",
+      "address": "79 Quezon St., Quezon City, Metro Manila",
+      "phone": "(02) 8921-4478",
+      "tags": [
+        "Hot Grill 24/7",
+        "Takeout",
+        "Dine-in Bench"
+      ],
+      "badge": "TOP RATED",
+      "quote": "The original taste ng burger ng bayan sa QC! Griddle is always hot.",
+      "open24": true,
+      "delivery": true,
+      "x": 64,
+      "y": 34
+    },
+    {
+      "id": "qc-morato",
+      "name": "ANGEL'S BURGER - DR. LAZCANO TOMAS MORATO",
+      "city": "Quezon City",
+      "rating": 4.9,
+      "reviews": 23,
+      "distance": "2.1 km",
+      "address": "Dr. Lazcano St. cor. Tomas Morato, Quezon City",
+      "phone": "(02) 8374-1290",
+      "tags": [
+        "Fresh Buns",
+        "Express Window",
+        "Street Slot"
+      ],
+      "badge": "POPULAR",
+      "quote": "Perfect spot after late-night gimmick along Morato. Best footlong with cheese!",
+      "open24": true,
+      "delivery": true,
+      "x": 68,
+      "y": 38
+    },
+    {
+      "id": "qc-cloverleaf",
+      "name": "ANGEL'S BURGER - CLOVERLEAF BRANCH",
+      "city": "Quezon City",
+      "rating": 4.5,
+      "reviews": 31,
+      "distance": "3.5 km",
+      "address": "Cloverleaf, Balintawak, Quezon City",
+      "phone": "(02) 8361-8011",
+      "tags": [
+        "Curbside Pickup",
+        "Takeout",
+        "Dine-in Stool"
+      ],
+      "badge": "24 HRS OPEN",
+      "quote": "Sulit pang-baon bago bumiyahe pa-NLEX.",
+      "open24": true,
+      "delivery": false,
+      "x": 54,
+      "y": 24
+    },
+    {
+      "id": "qc-tandangsora",
+      "name": "ANGEL'S BURGER - TANDANG SORA",
+      "city": "Quezon City",
+      "rating": 4.7,
+      "reviews": 65,
+      "distance": "4.1 km",
+      "address": "Tandang Sora Ave. cor. Commonwealth, Quezon City",
+      "phone": "(02) 8932-5100",
+      "tags": [
+        "Hot Grill 24/7",
+        "Takeout",
+        "Quick Bite Counter"
+      ],
+      "badge": "HIGH TRAFFIC",
+      "quote": "Laging masipag si Kuya sa grill kahit 3am. Malapit sa terminal ng jeep.",
+      "open24": true,
+      "delivery": true,
+      "x": 76,
+      "y": 26
+    },
+    {
+      "id": "qc-cubao",
+      "name": "ANGEL'S BURGER - CUBAO AURORA",
+      "city": "Quezon City",
+      "rating": 4.6,
+      "reviews": 94,
+      "distance": "4.8 km",
+      "address": "Aurora Blvd. near Gateway Mall & LRT-2, Quezon City",
+      "phone": "(02) 8911-3092",
+      "tags": [
+        "LRT-2 Access",
+        "24/7 Peak Commute",
+        "GCash & Cash"
+      ],
+      "badge": "COMMUTER FAVORITE",
+      "quote": "Unang kagat bago sumakay ng LRT-2!",
+      "open24": true,
+      "delivery": true,
+      "x": 74,
+      "y": 44
+    },
+    {
+      "id": "qc-novaliches",
+      "name": "ANGEL'S BURGER - NOVALICHES BAYAN",
+      "city": "Quezon City",
+      "rating": 4.5,
+      "reviews": 45,
+      "distance": "6.2 km",
+      "address": "Quirino Highway, Novaliches, Quezon City",
+      "phone": "(02) 8936-7782",
+      "tags": [
+        "Express Window",
+        "Double Flat-Top",
+        "Kanto Corner"
+      ],
+      "badge": "24 HRS OPEN",
+      "quote": "Bagong luto lagi kahit rush hour sa Bayan.",
+      "open24": true,
+      "delivery": true,
+      "x": 78,
+      "y": 14
+    },
+    {
+      "id": "cal-10thave",
+      "name": "ANGEL'S BURGER 10TH AVE",
+      "city": "Caloocan",
+      "rating": 4.8,
+      "reviews": 41,
+      "distance": "0.8 km",
+      "address": "10th Ave., Caloocan City",
+      "phone": "(02) 3444-2029",
+      "tags": [
+        "Delivery",
+        "Takeout",
+        "Fast Food"
+      ],
+      "badge": "24/7 OPEN",
+      "quote": "Crispy bun at juicy patty, laging bagong luto sa mantika.",
+      "open24": true,
+      "delivery": true,
+      "x": 42,
+      "y": 22
+    },
+    {
+      "id": "cal-kasarinlan",
+      "name": "ANGEL'S BURGER - KASARINLAN BRANCH",
+      "city": "Caloocan",
+      "rating": 4.7,
+      "reviews": 14,
+      "distance": "1.5 km",
+      "address": "Tuna St., Kasarinlan, Caloocan",
+      "phone": "(02) 8288-4410",
+      "tags": [
+        "Curbside Pickup",
+        "24 Hours Sizzling"
+      ],
+      "badge": "DRIVE-THRU",
+      "quote": "Mabilis ang service kahit madaming nakapila.",
+      "open24": true,
+      "delivery": false,
+      "x": 36,
+      "y": 26
+    },
+    {
+      "id": "cal-dagat",
+      "name": "ANGEL'S BURGER - DAGAT-DAGATAN BRANCH",
+      "city": "Caloocan",
+      "rating": 4.6,
+      "reviews": 12,
+      "distance": "2.2 km",
+      "address": "Longaray St., Dagat-Dagatan, Caloocan",
+      "phone": "(02) 8287-9901",
+      "tags": [
+        "Dine-in",
+        "Takeout"
+      ],
+      "badge": "DINE-IN & TAKEOUT",
+      "quote": "Solid midnight snack spot! Grabe ang bilis ng luto kahit alas-dos ng madaling araw.",
+      "open24": true,
+      "delivery": true,
+      "x": 34,
+      "y": 30
+    },
+    {
+      "id": "cal-monumento",
+      "name": "ANGEL'S BURGER - MONUMENTO CIRCLE",
+      "city": "Caloocan",
+      "rating": 4.9,
+      "reviews": 112,
+      "distance": "2.8 km",
+      "address": "Rizal Ave. Ext. cor. Samson Rd., Caloocan City",
+      "phone": "(02) 8888-2643",
+      "tags": [
+        "24 Hrs Open",
+        "Counter Seats"
+      ],
+      "badge": "TOP RATED IN CALOOCAN",
+      "quote": "Iconic meeting place bago umuwi! Doble burger with egg at cheese, mainit agad in 3 minutes.",
+      "open24": true,
+      "delivery": true,
+      "x": 44,
+      "y": 18
+    },
+    {
+      "id": "cal-bagongsilang",
+      "name": "ANGEL'S BURGER - BAGONG SILANG (PHASE 1)",
+      "city": "Caloocan",
+      "rating": 4.5,
+      "reviews": 58,
+      "distance": "5.4 km",
+      "address": "Langit Road, Bagong Silang, North Caloocan",
+      "phone": "(02) 8962-1180",
+      "tags": [
+        "Near Jeepney Terminal",
+        "Cheesy Footlong Ready"
+      ],
+      "badge": "OPEN DAILY",
+      "quote": "Paborito ng mga taga-North Caloocan!",
+      "open24": false,
+      "delivery": true,
+      "x": 62,
+      "y": 10
+    },
+    {
+      "id": "cal-camarin",
+      "name": "ANGEL'S BURGER - CAMARIN ROAD",
+      "city": "Caloocan",
+      "rating": 4.6,
+      "reviews": 27,
+      "distance": "6.0 km",
+      "address": "Camarin Road cor. Susano, North Caloocan",
+      "phone": "(02) 8961-3345",
+      "tags": [
+        "Express Delivery",
+        "Fast Food & Dine-in"
+      ],
+      "badge": "NORTH CALOOCAN",
+      "quote": "Mainit na cheesy burger kahit umuulan.",
+      "open24": true,
+      "delivery": true,
+      "x": 68,
+      "y": 12
+    },
+    {
+      "id": "psy-rotonda",
+      "name": "ANGEL'S BURGER - PASAY ROTONDA (TAFT AVE)",
+      "city": "Pasay City",
+      "rating": 4.8,
+      "reviews": 100,
+      "distance": "0.5 km",
+      "address": "EDSA cor. Taft Ave., Pasay City (Near MRT & LRT Terminal)",
+      "phone": "0951 688 7397",
+      "tags": [
+        "Takeout",
+        "Sizzling Fresh"
+      ],
+      "badge": "TOP RATED",
+      "quote": "Passed by to grab some cheeseburger and footlong hotdogs bago sumakay ng bus/MRT! Mainit at laging bagong luto.",
+      "open24": true,
+      "delivery": true,
+      "x": 48,
+      "y": 76
+    },
+    {
+      "id": "psy-baclaran",
+      "name": "ANGEL'S BURGER - BACLARAN REDEMPTORIST",
+      "city": "Pasay City",
+      "rating": 4.7,
+      "reviews": 76,
+      "distance": "1.1 km",
+      "address": "Redemptorist Road near Roxas Blvd., Pasay City",
+      "phone": "(02) 8851-4402",
+      "tags": [
+        "Dine-in",
+        "Takeout"
+      ],
+      "badge": "OPEN 24 HOURS",
+      "quote": "Mainit na burger pagkatapos magsimba o mamalengke. Sulit ang cheese dog combo!",
+      "open24": true,
+      "delivery": true,
+      "x": 42,
+      "y": 84
+    },
+    {
+      "id": "psy-libertad",
+      "name": "ANGEL'S BURGER - LIBERTAD (ARNAIZ AVE)",
+      "city": "Pasay City",
+      "rating": 4.6,
+      "reviews": 52,
+      "distance": "1.8 km",
+      "address": "Arnaiz Ave. cor. FB Harrison, Pasay City",
+      "phone": "(02) 8831-7719",
+      "tags": [
+        "Takeout",
+        "Dine-in",
+        "Hot Sizzle"
+      ],
+      "badge": "HOT SIZZLE",
+      "quote": "Conveniently situated right along the jeepney lines. Mabilis mag-grill ang staff kahit rush hour.",
+      "open24": true,
+      "delivery": false,
+      "x": 46,
+      "y": 70
+    },
+    {
+      "id": "psy-malibay",
+      "name": "ANGEL'S BURGER - DOMINGA ST MALIBAY",
+      "city": "Pasay City",
+      "rating": 4.5,
+      "reviews": 34,
+      "distance": "2.4 km",
+      "address": "Malibay Residential Core, Pasay City",
+      "phone": "(02) 8853-2210",
+      "tags": [
+        "Curbside Pickup"
+      ],
+      "badge": "OPEN 24/7",
+      "quote": "Neighborhood staple for late night snacks and early breakfast runs with hot egg add-ons.",
+      "open24": true,
+      "delivery": true,
+      "x": 54,
+      "y": 78
+    },
+    {
+      "id": "psy-tramo",
+      "name": "ANGEL'S BURGER - TRAMO CORNER BUENDIA",
+      "city": "Pasay City",
+      "rating": 4.7,
+      "reviews": 81,
+      "distance": "2.9 km",
+      "address": "Tramo St. cor. Gil Puyat Ave. (Buendia), Pasay City",
+      "phone": "(02) 8844-6012",
+      "tags": [
+        "Late Night Hotspot",
+        "Fast Food"
+      ],
+      "badge": "LATE NIGHT HOTSPOT",
+      "quote": "Near BPO offices and jeepney transfer stations. Always equipped with chilled bottled drinks.",
+      "open24": true,
+      "delivery": true,
+      "x": 52,
+      "y": 68
+    },
+    {
+      "id": "psy-villamor",
+      "name": "ANGEL'S BURGER - VILLAMOR AIRBASE ROAD",
+      "city": "Pasay City",
+      "rating": 4.6,
+      "reviews": 43,
+      "distance": "3.6 km",
+      "address": "Andrews Ave. near Villamor, Pasay City (Terminal 3 Route)",
+      "phone": "(02) 8852-9088",
+      "tags": [
+        "Takeout",
+        "Dine-in"
+      ],
+      "badge": "AIRPORT ROUTE",
+      "quote": "Great pre-flight or post-arrival quick bite for taxi drivers, riders, and travelers.",
+      "open24": true,
+      "delivery": true,
+      "x": 58,
+      "y": 84
+    }
+  ]
+}
